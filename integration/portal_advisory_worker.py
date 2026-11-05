@@ -14,6 +14,8 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "runtime"))
 from local_model import LocalModelHold, advise, read_key
 
+import utils.transport
+import utils.session
 SCHEMA = "PORTAL_WORKER_RECEIPT_V1"
 DENIAL_FIELDS = (
     "protected_effects_authorized",
